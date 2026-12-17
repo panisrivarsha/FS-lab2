@@ -1,0 +1,89 @@
+/* General Styling */
+body {
+    font-family: Arial;
+    margin: 20px;
+    padding-top: 80px;
+}
+
+h2 {
+    color: blue;
+    margin-top: 30px;
+}
+
+/* Fixed Header */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: navy;
+    color: white;
+    padding: 15px;
+    margin: 0;
+    z-index: 1000;
+}
+
+/* Exercise 1: Static and Relative */
+
+.static {
+    position: static;
+    background-color: lightblue;
+    padding: 20px;
+    margin: 10px;
+}
+
+.relative {
+    position: relative;
+    top: 10px;
+    left: 30px;
+    background-color: lightgreen;
+    padding: 20px;
+    margin: 10px;
+}
+
+/* Exercise 2: Float Image */
+
+.float-container {
+    overflow: auto;
+    background-color: lightyellow;
+    padding: 10px;
+}
+
+img {
+    width: 150px;
+    height: 120px;
+    float: left;
+    margin-right: 15px;
+}
+
+/* Exercise 3: Two Column Layout */
+
+.container {
+    position: relative;
+    height: 200px;
+    background-color: lightgray;
+}
+
+.sidebar {
+    position: absolute;
+    width: 120px;
+    height: 160px;
+    background-color: orange;
+    padding: 10px;
+}
+
+.content {
+    margin-left: 160px;
+    background-color: lightblue;
+    padding: 10px;
+    height: 180px;
+}
+
+/* Exercise 4: Scrolling Content */
+
+.extra {
+    height: 600px;
+    background-color: lightyellow;
+    padding: 20px;
+}
+
